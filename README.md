@@ -14,6 +14,7 @@ HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
 | **Stufen** | Leicht 9 × 9 Felder mit 10 Minen, Mittel 12 × 16 mit 30 Minen, Schwer 14 × 24 mit 69 Minen |
 | **Spiel** | Erster Zug immer sicher, leere Felder decken ihre Umgebung selbst auf, Zähler der noch nicht markierten Minen |
 | **Bedienung** | Umschalter „Aufdecken / Markieren“ für Touch, rechte Maustaste zum Markieren, vollständig per Tastatur spielbar |
+| **Darstellung** | Tag im knallbunten Retro-Look, Nacht in Schwarz mit Neonfarben; folgt der Geräteeinstellung, im Zahnrad umschaltbar |
 
 ---
 
@@ -24,7 +25,8 @@ rundherum sind immer frei. Zahlen zeigen, wie viele Minen in den bis zu acht
 Nachbarfeldern liegen. Zum Markieren den Umschalter auf „Markieren“ stellen
 oder am Rechner die rechte Maustaste nutzen. Tastatur: Pfeiltasten wählen ein
 Feld, Enter oder Leertaste führen den gewählten Modus aus, F markiert.
-„Neu“ startet ein neues Spiel.
+„Neu“ startet ein neues Spiel. Das Zahnrad oben rechts schaltet zwischen
+Auto, Tag und Nacht um; die Auswahl gilt nur bis zum Neuladen.
 
 Das Spiel läuft ausschließlich im Browser; es wird nichts gespeichert und
 nichts übertragen.
@@ -52,6 +54,9 @@ nichts übertragen.
 - Symbole (Mine, Fahne) als selbst gezeichnete SVG-Grafiken; vollständig
   offline lauffähig.
 - Keine Cookies, keine Speicherung auf dem Gerät, kein Tracking.
+- Strenge Content Security Policy: Die Seite darf nichts von außen nachladen.
+- Hell- und Dunkelmodus (folgt der Geräteeinstellung, im Zahnrad umschaltbar).
+- Web-App-Manifest für „Zum Home-Bildschirm“.
 - `index.html` ist minifiziert.
 
 ---
