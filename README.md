@@ -3,7 +3,7 @@
 Das klassische Minen-Räumspiel im knallbunten Retro-Look – als einzelnes
 HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
 
-**Live:** https://btm404.github.io/Minenfeld/
+**Live:** https://www.btm404.de/Minenfeld/
 
 ---
 
@@ -40,8 +40,10 @@ nichts übertragen.
 - Die Spielfelder sind hochkant angelegt, damit sie auf das Handy passen. Die
   Minendichte entspricht den klassischen Stufen: 10 / 81 = 12,3 %,
   30 / 192 = 15,6 %, 69 / 336 = 20,5 %.
-- Die Minen werden erst nach dem ersten Zug zufällig verteilt (Zufallszahlen
-  des Browsers). Wie beim Vorbild kann es Stellungen geben, die sich nur durch
+- Die Minen werden erst nach dem ersten Zug zufällig verteilt
+  (`crypto.getRandomValues` des Browsers, gleichverteilt per
+  Verwerfungsverfahren, Auswahl nach Fisher–Yates); das erste Feld und seine
+  Nachbarn bleiben frei. Wie beim Vorbild kann es Stellungen geben, die sich nur durch
   Raten lösen lassen.
 - Auf sehr schmalen Bildschirmen (320 px) sind die Felder der Stufe „Schwer“
   nur rund 20 px groß.
@@ -71,5 +73,6 @@ Siehe [OFL.txt](OFL.txt).
 
 ---
 
-© 2026 tangomike. Alle Rechte vorbehalten. Siehe [LICENSE](LICENSE).
-[Übersicht & Datenschutz](https://btm404.github.io/)
+© 2026 tangomike. Alle Rechte vorbehalten – auch an Logo, Favicon, Grafiken, Texten und Gestaltung sowie an den Zeichen „btm404“ und „tangomike“; jede Verwendung, auch auszugsweise oder zum Training von Software, nur mit schriftlicher Genehmigung. Siehe [LICENSE](LICENSE).
+Privates, nicht kommerzielles Angebot. Kontakt, Lob und Tadel: operator@btm404.de
+[Übersicht & Datenschutz](https://www.btm404.de/)
