@@ -13,6 +13,7 @@ HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
 |---------|----------|
 | **Stufen** | Leicht 9 × 9 Felder mit 10 Minen, Mittel 12 × 16 mit 30 Minen, Schwer 14 × 24 mit 69 Minen |
 | **Spiel** | Erster Zug immer sicher, leere Felder decken ihre Umgebung selbst auf, Zähler der noch nicht markierten Minen |
+| **Chef kommt!** | Roter Knopf: sofort eine Tabelle statt des Spiels, das Spiel steht still; zurück mit „Zurück“ oder Esc |
 | **Bedienung** | Umschalter „Aufdecken / Markieren“ für Touch, rechte Maustaste zum Markieren, vollständig per Tastatur spielbar |
 | **Darstellung** | Tag im knallbunten Retro-Look, Nacht in Schwarz mit Neonfarben; folgt der Geräteeinstellung, im Zahnrad umschaltbar |
 
